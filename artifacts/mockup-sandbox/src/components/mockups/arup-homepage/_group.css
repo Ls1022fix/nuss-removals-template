@@ -1,0 +1,16 @@
+:root {
+  --font-sans: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-display: 'Spectral', Georgia, serif;
+
+  --background: 0 0% 100%;
+  --foreground: 0 0% 10%;
+  --primary: 353 100% 44%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 0 0% 96%;
+  --secondary-foreground: 0 0% 10%;
+  --muted: 0 0% 94%;
+  --muted-foreground: 0 0% 40%;
+  --accent: 353 100% 44%;
+  --accent-foreground: 0 0% 100%;
+  --border: 0 0% 90%;
+}

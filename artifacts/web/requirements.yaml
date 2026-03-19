@@ -1,0 +1,10 @@
+packages:
+  "framer-motion": "For premium scroll animations and page transitions"
+  "lucide-react": "For UI icons across the site"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For robust tailwind class merging"
+
+notes:
+  - This is a static frontend-only site as requested, but structured to easily connect to a backend later.
+  - Used Unsplash images for realistic architectural and corporate photography.
+  - Framer Motion used for scroll-reveals to give the site a premium, "wow" feel.
